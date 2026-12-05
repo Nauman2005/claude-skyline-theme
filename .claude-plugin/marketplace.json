@@ -1,0 +1,6 @@
+{
+  "name": "claude-skyline-theme",
+  "description": "Skyline: a night-skyline look for the Claude desktop app.",
+  "owner": { "name": "Nauman2005" },
+  "plugins": [{ "name": "skyline", "source": "./" }]
+}
