@@ -1,5 +1,6 @@
 {
   "name": "skyline",
   "version": "0.1.0",
+  "license": "MIT",
   "description": "Night-skyline look for the Claude desktop app: a drawn city at dusk, dark glass panels and a sunset-amber accent."
 }
